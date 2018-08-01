@@ -1,1 +1,6 @@
 Welcome to the https://github.com/Cristie/git[git] Wiki.
+
+https://github.com/Cristie[Cristie on GitHub]
+
+
+Copyrights(c) Christine Sindelar. All Rights Reserved.
